@@ -5,7 +5,7 @@ VALUES
 (3, 'Sophia Lee', 'sophia@example.com', 'UK', '2026-02-01'),
 (4, 'Noah Wilson', 'noah@example.com', 'USA', '2026-02-10');
 
-INSERT INTO Features
+INSERT INTO Features 
 VALUES
 (1, 'AI Assistant', 'AI'),
 (2, 'Dashboard', 'Analytics'),
