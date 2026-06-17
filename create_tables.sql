@@ -5,7 +5,7 @@ CREATE TABLE Users
     email VARCHAR(100),
     country VARCHAR(50),
     signup_date DATE
-);
+); 
 
 CREATE TABLE Features
 (
